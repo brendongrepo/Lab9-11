@@ -1,0 +1,17 @@
+Enter the path to the SalesData.txt file: C:\Users\brend\Documents\School\Fall 2025\Java Programming (CISC190)\Lab 9+11\SalesData.txt
+Week1 Info
+Total Sales: $27,461.00
+Avg Daily Sales for Week: $3,923.00
+Week2 Info
+Total Sales: $12,058.34
+Avg Daily Sales for Week: $1,722.62
+Week3 Info
+Total Sales: $35,000.00
+Avg Daily Sales for Week: $5,000.00
+Week4 Info
+Total Sales: $12,092.75
+Avg Daily Sales for Week: $1,727.54
+Total Sales for all Weeks: $86,612.09
+Avg Weekly Sales: $21,653.02
+Week3 had the highest amount of sales
+Week2 had the lowest amount of sales
